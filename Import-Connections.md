@@ -1,7 +1,7 @@
 Connections can be imported using a CSV file. Any users in the file that already exist will be updated with the data in the file.
 
-- ***Required fields***: `username`, `title`, `sort-title`, `entry-method`, `site-type`, `url`, `connection-group`, `connection-link`, `contact-info`
-- ***All fields***: `username`, `title`, `slug`, `sort-title`, `entry-method`, `site-type`, `connection-group`, `connection-link`, `contact-info`, `content`
+- ***Required fields***: username, title, sort-title, entry-method, site-type, url, connection-group, connection-link, contact-info
+- ***All fields***: username, title, slug, sort-title, entry-method, site-type, connection-group, connection-link, contact-info, content
 
 Field Descriptions
 
