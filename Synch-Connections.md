@@ -10,4 +10,7 @@ Check or synch all of the Connections on the site.
 
 **CRON Job**
 
+An example CRON job that will be performed every morning at 4AM:
+
 `0 4 * * * /usr/bin/curl --silent --user-agent Chrome http://__connections_site__/?synch-connections`
+
