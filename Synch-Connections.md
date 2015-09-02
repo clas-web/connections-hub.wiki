@@ -10,4 +10,4 @@ Check or synch all of the Connections on the site.
 
 **CRON Job**
 
-`TODO: cron job command goes here`
+`0 4 * * * /usr/bin/curl --silent --user-agent Chrome http://__connections_site__/?synch-connections`
