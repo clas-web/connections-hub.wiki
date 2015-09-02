@@ -3,7 +3,7 @@ Connections can be imported using a CSV file. Any users in the file that already
 - ***Required fields:*** username, title, sort-title, entry-method, site-type, url, connection-group, connection-link, contact-info
 - ***All fields:*** username, title, slug, sort-title, entry-method, site-type, connection-group, connection-link, contact-info, content
 
-Field Descriptions
+*Field Descriptions*
 
 - ***username:*** The WordPress username for the user, used as a key for the Connections Post. If the same username appears multiple times in the file, then the first entry will only be used, except in the case of connection-group and connection-link (see below).
 - ***title:*** The title of the post, usually the user's full name.
