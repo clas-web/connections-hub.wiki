@@ -1,4 +1,4 @@
-The Connections Hub aggregates content from multiple posts or sites into a single hub site by means of a "connection" custom post type.  A connections post can be maintained manually or synched with a local WordPress site, remote WordPress site using the Connections Spoke plugin, or an RSS feed.
+The Connections Hub WordPress plugin aggregates content from multiple posts or sites into a single hub site by means of a "connection" custom post type.  A connections post can be maintained manually or synched with a local WordPress site, remote WordPress site using the Connections Spoke plugin, or an RSS feed.
 
 ## Installation
 1. Extract the Connections Hub files to a folder within the WordPress plugins folder.
